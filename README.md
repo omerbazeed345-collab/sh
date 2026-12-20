@@ -1,26 +1,3 @@
-# ATELIER NŪR — Luxury Minimalist Custom Furniture Store (Pure HTML5 / CSS3 / Vanilla JS)
-
-متجر أثاث فاخر حسب الطلب مبني **حصرياً** باستخدام:
-- **HTML5**
-- **CSS3**
-- **Vanilla JavaScript**
-- مكتبة **Three.js** المساعدة (مضمّنة محلياً داخل `js/vendor/`) لتشغيل المعاينة ثلاثية الأبعاد بدون إنترنت وبدون أي أداة بناء (لا Node.js، لا Vite، لا React، لا Tailwind، لا Bootstrap).
-
-## طريقة التشغيل (مباشرة أو عبر خادم محلي)
-
-### الخيار 1: الفتح المباشر (الأسهل)
-1. فك الضغط عن مجلد `Furniture-Store`.
-2. افتح ملف **`index.html`** مباشرة بالنقر المزدوج في أي متصفح حديث (Chrome / Edge / Firefox).
-3. جميع الصفحات والصور ونماذج Three.js ثلاثية الأبعاد تعمل محلياً ومباشرة بدون إنترنت أو بناء!
-
-### الخيار 2: التشغيل عبر خادم محلي (مستحسن لتطوير WebGL أو تحميل ملفات GLB مستقبلاً)
-- باستخدام إضافة **Live Server** داخل VS Code (زر Go Live).
-- أو عبر Python:
-  ```bash
-  cd Furniture-Store
-  python -m http.server 8000
-  ```
-  ثم افتح `http://localhost:8000`.
 
 ## هيكل المشروع
 ```text
