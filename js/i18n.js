@@ -1,7 +1,7 @@
-/* ATELIER NŪR — Complete Bilingual Arabic (RTL) & English (LTR) Dictionary */
+/* ROAG — Complete Bilingual Arabic (RTL) & English (LTR) Dictionary */
 window.AtelierI18n = {
   ar: {
-    brandName: 'أتيليه نور',
+    brandName: 'رواق',
     brandTag: 'صناعة الأثاث المعماري حسب الطلب',
     navHome: 'الرئيسية',
     navShop: 'المتجر',
@@ -15,7 +15,7 @@ window.AtelierI18n = {
     footerExplore: 'استكشف',
     footerTools: 'الأدوات التفاعلية',
     footerContact: 'تواصل معنا',
-    footerRights: 'جميع الحقوق محفوظة © أتيليه نور للأثاث المخصص.',
+    footerRights: 'جميع الحقوق محفوظة ©رواق للأثاث المخصص.',
     footerWarranty: 'خشب طبيعي مستدام · ضمان 10 سنوات',
     footerAddress: 'حي التصميم، الرياض',
     customizeBtn: 'خصّص هذه القطعة',
@@ -24,14 +24,14 @@ window.AtelierI18n = {
 
     // Page Titles
     titleHome: 'أتيليه نور — أثاث فاخر حسب الطلب',
-    titleShop: 'المتجر — أتيليه نور',
-    titleProduct: 'تفاصيل المنتج — أتيليه نور',
-    titleDesigner: 'مصمم الأثاث ثلاثي الأبعاد — أتيليه نور',
-    titleRoom: 'مصمم الغرف ثلاثي الأبعاد — أتيليه نور',
-    titleAbout: 'من نحن — أتيليه نور',
-    titleContact: 'تواصل معنا — أتيليه نور',
-    titleCart: 'السلة وطلب عرض السعر — أتيليه نور',
-    titleAdmin: 'لوحة التحكم — أتيليه نور',
+    titleShop: 'المتجر —رواق',
+    titleProduct: 'تفاصيل المنتج —رواق',
+    titleDesigner: 'مصمم الأثاث ثلاثي الأبعاد —رواق',
+    titleRoom: 'مصمم الغرف ثلاثي الأبعاد —رواق',
+    titleAbout: 'من نحن —رواق',
+    titleContact: 'تواصل معنا —رواق',
+    titleCart: 'السلة وطلب عرض السعر —رواق',
+    titleAdmin: 'لوحة التحكم —رواق',
 
     // Home Page
     homeHeroEyebrow: 'حرفية خشبية فاخرة · تصميم ثلاثي الأبعاد فوري',
@@ -132,7 +132,7 @@ window.AtelierI18n = {
     // About
     aboutEyebrow: 'قصتنا وفلسفتنا',
     aboutTitle: 'حيث تلتقي الحرفية الخشبية بالتقنية ثلاثية الأبعاد',
-    aboutDesc: 'وُلد أتيليه نور من قناعة بسيطة: أن كل منزل يستحق أثاثاً مفصّلاً على مقاس مساحته تماماً، لا أن يضطر أصحاب المنازل للتنازل أمام المقاسات الجاهزة. نختار أخشاب البلوط والجوز والزان المجففة بعناية، ونصنع كل قطعة بوصلات معمارية متينة تدوم لعقود.',
+    aboutDesc: 'وُلدرواق من قناعة بسيطة: أن كل منزل يستحق أثاثاً مفصّلاً على مقاس مساحته تماماً، لا أن يضطر أصحاب المنازل للتنازل أمام المقاسات الجاهزة. نختار أخشاب البلوط والجوز والزان المجففة بعناية، ونصنع كل قطعة بوصلات معمارية متينة تدوم لعقود.',
     aboutCheck1: 'أخشاب مستدامة معتمدة FSC',
     aboutCheck2: 'تشطيبات زيتية آمنة صديقة للبيئة',
     aboutCheck3: 'معاينة رقمية 3D قبل القص',
@@ -172,7 +172,7 @@ window.AtelierI18n = {
 
     // Admin
     adminEyebrow: 'إدارة عمليات الأتيليه',
-    adminTitle: 'لوحة تحكم أتيليه نور',
+    adminTitle: 'لوحة تحكمرواق',
     adminDesc: 'إدارة المنتجات، أسعار الأخشاب، طلبات العملاء، والتصاميم المحفوظة.',
     adminTabOverview: 'نظرة عامة',
     adminTabProducts: 'المنتجات',
@@ -200,7 +200,7 @@ window.AtelierI18n = {
   },
 
   en: {
-    brandName: 'ATELIER NŪR',
+    brandName: 'ROAG',
     brandTag: 'Bespoke Architectural Furniture',
     navHome: 'Home',
     navShop: 'Shop',
@@ -214,7 +214,7 @@ window.AtelierI18n = {
     footerExplore: 'Explore',
     footerTools: 'Interactive Tools',
     footerContact: 'Atelier Contact',
-    footerRights: 'All rights reserved © Atelier Nūr Bespoke Furniture.',
+    footerRights: 'All rights reserved © ROAG Bespoke Furniture.',
     footerWarranty: 'FSC Solid Timber · 10-Year Warranty',
     footerAddress: 'Design District, Riyadh',
     customizeBtn: 'Customize',
@@ -222,15 +222,15 @@ window.AtelierI18n = {
     detailsBtn: 'Details',
 
     // Page Titles
-    titleHome: 'ATELIER NŪR — Bespoke Custom Furniture',
-    titleShop: 'Shop — ATELIER NŪR',
-    titleProduct: 'Product Details — ATELIER NŪR',
-    titleDesigner: '3D Furniture Configurator — ATELIER NŪR',
-    titleRoom: '3D Room Designer — ATELIER NŪR',
-    titleAbout: 'About — ATELIER NŪR',
-    titleContact: 'Contact — ATELIER NŪR',
-    titleCart: 'Cart & Quote — ATELIER NŪR',
-    titleAdmin: 'Admin Dashboard — ATELIER NŪR',
+    titleHome: 'ROAG — Bespoke Custom Furniture',
+    titleShop: 'Shop — ROAG',
+    titleProduct: 'Product Details — ROAG',
+    titleDesigner: '3D Furniture Configurator — ROAG',
+    titleRoom: '3D Room Designer — ROAG',
+    titleAbout: 'About — ROAG',
+    titleContact: 'Contact — ROAG',
+    titleCart: 'Cart & Quote — ROAG',
+    titleAdmin: 'Admin Dashboard — ROAG',
 
     // Home Page
     homeHeroEyebrow: 'Bespoke Timber Craft · Live 3D Studio',
@@ -331,7 +331,7 @@ window.AtelierI18n = {
     // About
     aboutEyebrow: 'Our Story & Philosophy',
     aboutTitle: 'Where Timber Craftsmanship Meets 3D Precision',
-    aboutDesc: 'Atelier Nūr was born from a simple conviction: every home deserves furniture tailored to its exact space rather than settling for standard sizes. We select kiln-dried oak, walnut, and beech and build each piece with enduring architectural joinery.',
+    aboutDesc: 'ROAG was born from a simple conviction: every home deserves furniture tailored to its exact space rather than settling for standard sizes. We select kiln-dried oak, walnut, and beech and build each piece with enduring architectural joinery.',
     aboutCheck1: 'FSC-Certified Sustainable Timber',
     aboutCheck2: 'Eco-Friendly Natural Oil Finishes',
     aboutCheck3: 'Live 3D Digital Preview Before Cutting',
@@ -371,7 +371,7 @@ window.AtelierI18n = {
 
     // Admin
     adminEyebrow: 'Atelier Operations',
-    adminTitle: 'Atelier Nūr Admin Dashboard',
+    adminTitle: 'ROAG Admin Dashboard',
     adminDesc: 'Manage products, timber pricing multipliers, customer orders, and saved designs.',
     adminTabOverview: 'Overview',
     adminTabProducts: 'Products',
