@@ -1,0 +1,81 @@
+<!doctype html>
+<html lang="ar" dir="rtl">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>مصمم الأثاث ثلاثي الأبعاد — أتيليه نور</title>
+  <link rel="icon" type="image/svg+xml" href="assets/icons/favicon.svg" />
+  <link href="https://fonts.googleapis.com/css2?family=Amiri:wght@400;700&family=Cormorant+Garamond:wght@600;700&family=Plus+Jakarta+Sans:wght@400;500;600;700&family=Tajawal:wght@400;500;700&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="css/style.css" />
+  <link rel="stylesheet" href="css/designer.css" />
+  <link rel="stylesheet" href="css/responsive.css" />
+</head>
+<body data-title-key="titleDesigner">
+  <header id="site-header"></header>
+
+  <main class="section" style="padding-top:36px;">
+    <div class="container">
+      <div class="section-head" style="margin-bottom:24px;">
+        <div>
+          <span class="eyebrow" data-i18n="cfgEyebrow">استوديو التصميم ثلاثي الأبعاد</span>
+          <h1 class="section-title" data-i18n="cfgTitle">مصمم الأثاث الذكي ثلاثي الأبعاد</h1>
+          <p class="section-desc" data-i18n="cfgDesc">غيّر النوع والخشب واللون والمقاسات بالسنتيمتر وشاهد القطعة تتحدث مباشرة بزاوية 360°.</p>
+        </div>
+        <div style="display:flex;flex-wrap:wrap;gap:8px;">
+          <button type="button" id="cfg-reset-btn" class="btn btn-secondary btn-sm" data-i18n="cfgReset">إعادة التصميم</button>
+          <button type="button" id="cfg-save-btn" class="btn btn-sage btn-sm" data-i18n="cfgSave">حفظ التصميم</button>
+          <button type="button" id="cfg-quote-btn" class="btn btn-primary btn-sm" data-i18n="cfgSendQuote">إرسال لطلب التسعير</button>
+        </div>
+      </div>
+
+      <div class="studio-layout">
+        <!-- 3D Viewport & Live Price -->
+        <div>
+          <div class="viewport-box">
+            <div id="furniture-3d-canvas" class="viewport-canvas"></div>
+            <span id="cfg-dim-pill" class="viewport-pill-start">200 × 220 × 60</span>
+            <div class="viewport-controls-end">
+              <button type="button" class="cam-btn active" data-cam="iso" data-i18n="cfgCamIso">منظور</button>
+              <button type="button" class="cam-btn" data-cam="front" data-i18n="cfgCamFront">أمامي</button>
+              <button type="button" class="cam-btn" data-cam="side" data-i18n="cfgCamSide">جانبي</button>
+              <button type="button" class="cam-btn" data-cam="top" data-i18n="cfgCamTop">علوي</button>
+              <button type="button" class="cam-btn" data-cam="rotate" title="↻">↻</button>
+            </div>
+            <div class="viewport-hint" data-i18n="cfgHint">اسحب للتدوير 360° · عجلة الماوس للتكبير والتصغير</div>
+          </div>
+
+          <div class="card price-bar">
+            <div>
+              <div class="label" style="margin:0;" data-i18n="cfgLivePrice">السعر التقديري المباشر</div>
+              <div id="cfg-price-total" class="price-big font-display">$0</div>
+              <div id="cfg-price-detail" class="text-muted" style="font-size:12px;"></div>
+            </div>
+            <button type="button" id="cfg-quote-btn-2" class="btn btn-primary" data-i18n="cfgAddQuote">أضف لطلب التسعير</button>
+          </div>
+        </div>
+
+        <!-- 5-Step Configurator Panel -->
+        <div class="card card-pad">
+          <div class="mb-3">
+            <label class="label" data-i18n="cfgDesignName">اسم التصميم</label>
+            <input type="text" id="cfg-name" class="input" />
+          </div>
+          <div id="cfg-step-tabs" class="step-tabs"></div>
+          <div id="cfg-step-body"></div>
+        </div>
+      </div>
+    </div>
+  </main>
+
+  <footer id="site-footer"></footer>
+
+  <script src="js/vendor/three.min.js"></script>
+  <script src="js/vendor/OrbitControls.js"></script>
+  <script src="js/data.js"></script>
+  <script src="js/i18n.js"></script>
+  <script src="js/pricing.js"></script>
+  <script src="js/three-helpers.js"></script>
+  <script src="js/main.js"></script>
+  <script src="js/furniture-designer.js"></script>
+</body>
+</html>

@@ -1,0 +1,46 @@
+<!doctype html>
+<html lang="ar" dir="rtl">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>لوحة التحكم — أتيليه نور</title>
+  <link rel="icon" type="image/svg+xml" href="assets/icons/favicon.svg" />
+  <link href="https://fonts.googleapis.com/css2?family=Amiri:wght@400;700&family=Cormorant+Garamond:wght@600;700&family=Plus+Jakarta+Sans:wght@400;500;600;700&family=Tajawal:wght@400;500;700&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="css/style.css" />
+  <link rel="stylesheet" href="css/designer.css" />
+  <link rel="stylesheet" href="css/responsive.css" />
+</head>
+<body data-title-key="titleAdmin">
+  <header id="site-header"></header>
+
+  <main class="section">
+    <div class="container">
+      <div class="section-head" style="margin-bottom:20px;">
+        <div>
+          <span class="eyebrow" data-i18n="adminEyebrow">إدارة عمليات الأتيليه</span>
+          <h1 class="section-title" data-i18n="adminTitle">لوحة تحكم أتيليه نور</h1>
+          <p class="section-desc" data-i18n="adminDesc">إدارة المنتجات، أسعار الأخشاب، طلبات العملاء، والتصاميم المحفوظة.</p>
+        </div>
+      </div>
+
+      <div class="admin-tabs">
+        <button type="button" class="pill-btn active" data-atab="overview" data-i18n="adminTabOverview">نظرة عامة</button>
+        <button type="button" class="pill-btn" data-atab="products" data-i18n="adminTabProducts">المنتجات</button>
+        <button type="button" class="pill-btn" data-atab="woods" data-i18n="adminTabWoods">الأخشاب والأسعار</button>
+        <button type="button" class="pill-btn" data-atab="orders" data-i18n="adminTabOrders">الطلبات والتسعير</button>
+        <button type="button" class="pill-btn" data-atab="designs" data-i18n="adminTabDesigns">التصاميم المحفوظة</button>
+      </div>
+
+      <div id="admin-tab-body"></div>
+    </div>
+  </main>
+
+  <footer id="site-footer"></footer>
+
+  <script src="js/data.js"></script>
+  <script src="js/i18n.js"></script>
+  <script src="js/pricing.js"></script>
+  <script src="js/main.js"></script>
+  <script src="js/admin.js"></script>
+</body>
+</html>
