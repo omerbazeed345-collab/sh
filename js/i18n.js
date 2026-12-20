@@ -47,7 +47,7 @@ window.AtelierI18n = {
     homeFloatDesc: 'رتّب الأثاث واكشف التعارضات قبل الشراء',
     homeFloatBtn: 'افتح مصمم الغرف',
 
-    homeFeaturedEyebrow: 'مختارات الأتيليه',
+    homeFeaturedEyebrow: 'مختارات رِواق | REWAQ',
     homeFeaturedTitle: 'أفضل القطع المصممة',
     homeFeaturedDesc: 'كل قطعة قابلة لإعادة التفصيل بالكامل من حيث المقاسات والأخشاب والتشطيبات.',
     homeViewAllBtn: 'عرض جميع المنتجات',
@@ -141,7 +141,7 @@ window.AtelierI18n = {
 
     // Contact
     contactEyebrow: 'استشارة معمارية مجانية',
-    contactTitle: 'تواصل مع فريق الأتيليه',
+    contactTitle: 'تواصل مع فريق رِواق | REWAQ',
     contactDesc: 'يسعدنا مساعدتك في اختيار نوع الخشب المناسب أو مراجعة أبعاد غرفتك قبل إرسال طلب التصنيع.',
     contactShowroomLabel: 'المعرض الرئيسي:',
     contactShowroomVal: 'حي التصميم المعماري، الرياض',
@@ -171,7 +171,7 @@ window.AtelierI18n = {
     cartSubmit: 'إرسال الطلب للإدارة',
 
     // Admin
-    adminEyebrow: 'إدارة عمليات الأتيليه',
+    adminEyebrow: 'إدارة عمليات رِواق | REWAQ',
     adminTitle: 'لوحة تحكم رِواق | REWAQ',
     adminDesc: 'إدارة المنتجات، أسعار الأخشاب، طلبات العملاء، والتصاميم المحفوظة.',
     adminTabOverview: 'نظرة عامة',
