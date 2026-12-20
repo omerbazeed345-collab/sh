@@ -1,7 +1,7 @@
-/* ROAG — Complete Bilingual Arabic (RTL) & English (LTR) Dictionary */
+/* رِواق | REWAQ — Complete Bilingual Arabic (RTL) & English (LTR) Dictionary */
 window.AtelierI18n = {
   ar: {
-    brandName: 'رواق',
+    brandName: 'رِواق | REWAQ',
     brandTag: 'صناعة الأثاث المعماري حسب الطلب',
     navHome: 'الرئيسية',
     navShop: 'المتجر',
@@ -15,7 +15,7 @@ window.AtelierI18n = {
     footerExplore: 'استكشف',
     footerTools: 'الأدوات التفاعلية',
     footerContact: 'تواصل معنا',
-    footerRights: 'جميع الحقوق محفوظة ©رواق للأثاث المخصص.',
+    footerRights: 'جميع الحقوق محفوظة ©رِواق | REWAQ للأثاث المخصص.',
     footerWarranty: 'خشب طبيعي مستدام · ضمان 10 سنوات',
     footerAddress: 'حي التصميم، الرياض',
     customizeBtn: 'خصّص هذه القطعة',
@@ -24,14 +24,14 @@ window.AtelierI18n = {
 
     // Page Titles
     titleHome: 'أتيليه نور — أثاث فاخر حسب الطلب',
-    titleShop: 'المتجر —رواق',
-    titleProduct: 'تفاصيل المنتج —رواق',
-    titleDesigner: 'مصمم الأثاث ثلاثي الأبعاد —رواق',
-    titleRoom: 'مصمم الغرف ثلاثي الأبعاد —رواق',
-    titleAbout: 'من نحن —رواق',
-    titleContact: 'تواصل معنا —رواق',
-    titleCart: 'السلة وطلب عرض السعر —رواق',
-    titleAdmin: 'لوحة التحكم —رواق',
+    titleShop: 'المتجر —رِواق | REWAQ',
+    titleProduct: 'تفاصيل المنتج —رِواق | REWAQ',
+    titleDesigner: 'مصمم الأثاث ثلاثي الأبعاد —رِواق | REWAQ',
+    titleRoom: 'مصمم الغرف ثلاثي الأبعاد —رِواق | REWAQ',
+    titleAbout: 'من نحن —رِواق | REWAQ',
+    titleContact: 'تواصل معنا —رِواق | REWAQ',
+    titleCart: 'السلة وطلب عرض السعر —رِواق | REWAQ',
+    titleAdmin: 'لوحة التحكم —رِواق | REWAQ',
 
     // Home Page
     homeHeroEyebrow: 'حرفية خشبية فاخرة · تصميم ثلاثي الأبعاد فوري',
@@ -132,7 +132,7 @@ window.AtelierI18n = {
     // About
     aboutEyebrow: 'قصتنا وفلسفتنا',
     aboutTitle: 'حيث تلتقي الحرفية الخشبية بالتقنية ثلاثية الأبعاد',
-    aboutDesc: 'وُلدرواق من قناعة بسيطة: أن كل منزل يستحق أثاثاً مفصّلاً على مقاس مساحته تماماً، لا أن يضطر أصحاب المنازل للتنازل أمام المقاسات الجاهزة. نختار أخشاب البلوط والجوز والزان المجففة بعناية، ونصنع كل قطعة بوصلات معمارية متينة تدوم لعقود.',
+    aboutDesc: 'وُلدرِواق | REWAQ من قناعة بسيطة: أن كل منزل يستحق أثاثاً مفصّلاً على مقاس مساحته تماماً، لا أن يضطر أصحاب المنازل للتنازل أمام المقاسات الجاهزة. نختار أخشاب البلوط والجوز والزان المجففة بعناية، ونصنع كل قطعة بوصلات معمارية متينة تدوم لعقود.',
     aboutCheck1: 'أخشاب مستدامة معتمدة FSC',
     aboutCheck2: 'تشطيبات زيتية آمنة صديقة للبيئة',
     aboutCheck3: 'معاينة رقمية 3D قبل القص',
@@ -172,7 +172,7 @@ window.AtelierI18n = {
 
     // Admin
     adminEyebrow: 'إدارة عمليات الأتيليه',
-    adminTitle: 'لوحة تحكمرواق',
+    adminTitle: 'لوحة تحكم رِواق | REWAQ',
     adminDesc: 'إدارة المنتجات، أسعار الأخشاب، طلبات العملاء، والتصاميم المحفوظة.',
     adminTabOverview: 'نظرة عامة',
     adminTabProducts: 'المنتجات',
@@ -200,7 +200,7 @@ window.AtelierI18n = {
   },
 
   en: {
-    brandName: 'ROAG',
+    brandName: 'رِواق | REWAQ',
     brandTag: 'Bespoke Architectural Furniture',
     navHome: 'Home',
     navShop: 'Shop',
@@ -214,7 +214,7 @@ window.AtelierI18n = {
     footerExplore: 'Explore',
     footerTools: 'Interactive Tools',
     footerContact: 'Atelier Contact',
-    footerRights: 'All rights reserved © ROAG Bespoke Furniture.',
+    footerRights: 'All rights reserved © رِواق | REWAQ Bespoke Furniture.',
     footerWarranty: 'FSC Solid Timber · 10-Year Warranty',
     footerAddress: 'Design District, Riyadh',
     customizeBtn: 'Customize',
@@ -222,15 +222,15 @@ window.AtelierI18n = {
     detailsBtn: 'Details',
 
     // Page Titles
-    titleHome: 'ROAG — Bespoke Custom Furniture',
-    titleShop: 'Shop — ROAG',
-    titleProduct: 'Product Details — ROAG',
-    titleDesigner: '3D Furniture Configurator — ROAG',
-    titleRoom: '3D Room Designer — ROAG',
-    titleAbout: 'About — ROAG',
-    titleContact: 'Contact — ROAG',
-    titleCart: 'Cart & Quote — ROAG',
-    titleAdmin: 'Admin Dashboard — ROAG',
+    titleHome: 'رِواق | REWAQ — Bespoke Custom Furniture',
+    titleShop: 'Shop — رِواق | REWAQ',
+    titleProduct: 'Product Details — رِواق | REWAQ',
+    titleDesigner: '3D Furniture Configurator — رِواق | REWAQ',
+    titleRoom: '3D Room Designer — رِواق | REWAQ',
+    titleAbout: 'About — رِواق | REWAQ',
+    titleContact: 'Contact — رِواق | REWAQ',
+    titleCart: 'Cart & Quote — رِواق | REWAQ',
+    titleAdmin: 'Admin Dashboard — رِواق | REWAQ',
 
     // Home Page
     homeHeroEyebrow: 'Bespoke Timber Craft · Live 3D Studio',
@@ -331,7 +331,7 @@ window.AtelierI18n = {
     // About
     aboutEyebrow: 'Our Story & Philosophy',
     aboutTitle: 'Where Timber Craftsmanship Meets 3D Precision',
-    aboutDesc: 'ROAG was born from a simple conviction: every home deserves furniture tailored to its exact space rather than settling for standard sizes. We select kiln-dried oak, walnut, and beech and build each piece with enduring architectural joinery.',
+    aboutDesc: 'رِواق | REWAQ was born from a simple conviction: every home deserves furniture tailored to its exact space rather than settling for standard sizes. We select kiln-dried oak, walnut, and beech and build each piece with enduring architectural joinery.',
     aboutCheck1: 'FSC-Certified Sustainable Timber',
     aboutCheck2: 'Eco-Friendly Natural Oil Finishes',
     aboutCheck3: 'Live 3D Digital Preview Before Cutting',
@@ -371,7 +371,7 @@ window.AtelierI18n = {
 
     // Admin
     adminEyebrow: 'Atelier Operations',
-    adminTitle: 'ROAG Admin Dashboard',
+    adminTitle: 'رِواق | REWAQ Admin Dashboard',
     adminDesc: 'Manage products, timber pricing multipliers, customer orders, and saved designs.',
     adminTabOverview: 'Overview',
     adminTabProducts: 'Products',
